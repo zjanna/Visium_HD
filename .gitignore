@@ -1,0 +1,58 @@
+# ============================================================
+# .gitignore — projekt Visium_HD (tarczyca PDTC)
+# ZASADA: KOD tak, DANE nie (dane pacjentow + rozmiar plikow)
+# ============================================================
+
+# --- DANE (NIGDY na GitHub: dane pacjentow + duze pliki) ---
+dane/
+data/
+WYNIKI/
+wyniki/
+results/
+*.rds
+*.h5
+*.h5ad
+*.loom
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.mtx
+*.parquet
+*.tiff
+*.tif
+*.cloupe
+*.loupe
+*.xlsx
+*.xls
+*.csv
+
+# --- WYKRESY (pochodne danych pacjenta — tkanka) ---
+*.png
+*.pdf
+*.jpg
+*.jpeg
+
+# --- SEKRETY (klucze API, srodowisko) ---
+.Renviron
+.Rprofile
+*api_key*
+*token*
+*secret*
+
+# --- LOGI ---
+logs/
+*.log
+
+# --- R / RStudio / Positron ---
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# ============================================================
+# Aby WYJATKOWO dodac konkretny bezpieczny plik mimo reguly:
+#   git add -f sciezka/plik.csv
+# (np. lista sygnatur genowych — nie zawiera danych pacjenta)
+# ============================================================
